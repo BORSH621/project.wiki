@@ -1,4 +1,4 @@
-# Концепция проекта (Concept): WeatherLSTM
+# Концепция проекта: WeatherLSTM
 
 ---
 
