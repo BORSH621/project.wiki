@@ -23,11 +23,11 @@
 ### Структура страниц в GitHub Wiki
 Результат работы оформляется непосредственно в Wiki-разделе репозитория:
 
-* **`Home`** — Главная страница: краткая информация о проекте, навигация по Wiki и список участников: https://github.com/BORSH621/project/wiki
-* **`Ideas`** — Описание трех сгенерированных идей по шаблону: https://github.com/BORSH621/project/wiki/Ideas
-* **`Evaluation`** — Мультикритериальная таблица оценок экспертов, расчеты и обоснование выбора финальной идеи: https://github.com/BORSH621/project/wiki/Evaluation
-* **`Concept`** — Концепция, устав, ограничения, SMART-цели и экономические расчеты (безубыточность, NPV): https://github.com/BORSH621/project/wiki/Concept
-* **`Stakeholders`** — Реестр заинтересованных сторон и матрица «интерес/влияние» в виде таблицы 2х2: https://github.com/BORSH621/project/wiki/Stakeholders
+* **`Home`** — Главная страница: краткая информация о проекте, навигация по Wiki и список участников: <br> https://github.com/BORSH621/project/wiki
+* **`Ideas`** — Описание трех сгенерированных идей по шаблону: <br> https://github.com/BORSH621/project/wiki/Ideas
+* **`Evaluation`** — Мультикритериальная таблица оценок экспертов, расчеты и обоснование выбора финальной идеи: <> https://github.com/BORSH621/project/wiki/Evaluation
+* **`Concept`** — Концепция, устав, ограничения, SMART-цели и экономические расчеты (безубыточность, NPV): <br> https://github.com/BORSH621/project/wiki/Concept
+* **`Stakeholders`** — Реестр заинтересованных сторон и матрица «интерес/влияние» в виде таблицы 2х2: <br> https://github.com/BORSH621/project/wiki/Stakeholders
 
 Эксперты:
 - Глазырин И.К.
