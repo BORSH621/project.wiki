@@ -28,6 +28,8 @@
 * **`Evaluation`** — Мультикритериальная таблица оценок экспертов, расчеты и обоснование выбора финальной идеи: <> https://github.com/BORSH621/project/wiki/Evaluation
 * **`Concept`** — Концепция, устав, ограничения, SMART-цели и экономические расчеты (безубыточность, NPV): <br> https://github.com/BORSH621/project/wiki/Concept
 * **`Stakeholders`** — Реестр заинтересованных сторон и матрица «интерес/влияние» в виде таблицы 2х2: <br> https://github.com/BORSH621/project/wiki/Stakeholders
+* **`Team`** - https://github.com/BORSH621/project/wiki/Team
+* **`Development`** - https://github.com/BORSH621/project/wiki/Development
 
 Эксперты:
 - Глазырин И.К.
