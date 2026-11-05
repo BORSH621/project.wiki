@@ -46,4 +46,4 @@
 - [WBS](https://github.com/BORSH621/project/wiki/WBS) - структурная декомпозиция проекта
 - [Backlog](https://github.com/BORSH621/project/wiki/Backlog) - бэклог, метки и приоритеты MoSCoW
 - [Issues](https://github.com/BORSH621/project/issues) - задачи проекта
-- [Pull requests](https://github.com/BORSH621/project/pulls) - открытый PR с первой задачей (T-01)
+- [Pull requests](https://github.com/BORSH621/project/pulls) - PR с первой задачей (T-01)
