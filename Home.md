@@ -41,7 +41,7 @@
 ## Лабораторная работа №4: Содержание и декомпозиция
 
 - [Requirements](https://github.com/BORSH621/project/wiki/Requirements) - функциональные требования, 7 функций и 10 use cases
-- [Non-functional-requirements](https://github.com/BORSH621/project/wiki/Non-functional-requirements) - нефункциональные требования
+- [Non-functional-requirements](https://github.com/BORSH621/project/wiki/Non%E2%80%90functional%E2%80%90requirements) - нефункциональные требования
 - [Architecture](https://github.com/BORSH621/project/wiki/Architecture) - HLD-диаграмма (PlantUML), компоненты и связи
 - [WBS](https://github.com/BORSH621/project/wiki/WBS) - структурная декомпозиция проекта
 - [Backlog](https://github.com/BORSH621/project/wiki/Backlog) - бэклог, метки и приоритеты MoSCoW
