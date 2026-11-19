@@ -47,3 +47,11 @@
 - [Backlog](https://github.com/BORSH621/project/wiki/Backlog) - бэклог, метки и приоритеты MoSCoW
 - [Issues](https://github.com/BORSH621/project/issues) - задачи проекта
 - [Pull requests](https://github.com/BORSH621/project/pulls) - PR с первой задачей (T-01)
+
+---
+
+## Лабораторная работа №5: Оценка задач и расписание
+
+   - [Estimation](https://github.com/BORSH621/project/wiki/Estimation) - оценки (Planning Poker, PERT), критический путь
+   - [GitHub Project](https://github.com/users/BORSH621/projects/2) - поля Estimate, Priority, Start/Target date, Road Map, спринты
+   - [Milestones](https://github.com/BORSH621/project/milestones)
