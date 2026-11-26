@@ -55,3 +55,9 @@
    - [Estimation](https://github.com/BORSH621/project/wiki/Estimation) - оценки (Planning Poker, PERT), критический путь
    - [GitHub Project](https://github.com/users/BORSH621/projects/2) - поля Estimate, Priority, Start/Target date, Road Map, спринты
    - [Milestones](https://github.com/BORSH621/project/milestones)
+
+---
+
+## Лабораторная работа №6: Стоимость проекта
+
+   - [Budget](https://github.com/BORSH621/project/wiki/Budget)
