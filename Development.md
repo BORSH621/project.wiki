@@ -95,7 +95,7 @@
 
 ## Kanban-доска и автоматизация
 
-Доска: [Kanban desk](https://github.com/users/BORSH621/projects/1/views/1).
+Доска: [Kanban desk](https://github.com/users/BORSH621/projects/2/views/5).
 
 ### Правила работы с доской
 
