@@ -1,7 +1,7 @@
 # Бюджет проекта
 
 ## Ссылки
-- [Google Sheets — Бюджет проекта](https://docs.google.com/spreadsheets/d/1V6hgXts-RpXXuYNXsXxC243SUind5AsE4encY2V77dM/edit?usp=sharing)
+- [Google Sheets - Бюджет проекта](https://docs.google.com/spreadsheets/d/1V6hgXts-RpXXuYNXsXxC243SUind5AsE4encY2V77dM/edit?usp=sharing)
 - [GitHub Project](https://github.com/users/BORSH621/projects/2/views/1)
 
 ## Состав документа
